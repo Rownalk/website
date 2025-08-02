@@ -1,0 +1,66 @@
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, rgb(250, 240, 240) 0%, yellow 100%);
+    position: relative;
+    overflow: hidden;
+    padding: 0 5%;
+
+}
+.hero-content {
+    max-width: 600px;
+    z-index: 2; 
+
+}
+.hero h1 {
+    font-size: 3rem; 
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: rgb(19, 19, 90);
+
+}
+.hero h2 {
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+    color: rgb(30, 8, 51);
+}
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: rgb(51, 51, 43);
+}
+/* Shape decoration */
+.shape {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(71, 9, 9, 0.11);
+    z-index: 0;
+
+}
+.shape-1 {
+    width: 300px;
+    height: 300px;
+    top: -100px;
+    right: -100px;
+    animation: pulse 2s infinite alternate;
+}
+.shape-2 {
+    width: 150px;
+    height: 150px;
+    bottom: 110px;
+    left: -50px;
+    animation: pulse 2s infinite alternate-reverse;
+}
+/* Pulse animation */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+    100% {
+        transform: scale(5);
+        opacity: 0.9;
+    }
+} 
